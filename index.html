@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeLearner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>CodeLearner</h1>
+        <div id="progress-bar"></div>
+    </header>
+
+    <main>
+        <section id="lesson-content">
+            <!-- The lesson text will be loaded here by JavaScript -->
+        </section>
+
+        <section id="code-editor-section">
+            <h3>Try it yourself:</h3>
+            <textarea id="code-editor"></textarea>
+            <button id="run-button">Run Code</button>
+        </section>
+
+        <section id="output-section">
+            <h3>Output:</h3>
+            <pre id="output"></pre>
+        </section>
+
+        <nav>
+            <button id="prev-lesson">Previous</button>
+            <button id="next-lesson">Next</button>
+        </nav>
+    </main>
+
+    <!-- Load our JavaScript files -->
+    <script src="js/lessons.js"></script>
+    <script src="js/jdoodle-api.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
